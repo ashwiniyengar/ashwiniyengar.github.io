@@ -11,7 +11,7 @@ author_profile: true
  -->
 {% include base_path %}
 
-* **Math for a better future** *A. Iyengar*
+* **Math for a better future**, *A. Iyengar*
     * Reflections on the AMS Congressional Fellowship. Published in Notices of the American Mathematical Society (January 2026). [link](https://www.ams.org/journals/notices/202601/noti3292/noti3292.html?adat=January%202026&trk=3292&pdfissue=202601&pdffile=rnoti-p54.pdf&cat=none&type=.html&utm_source=Informz&utm_medium=email&utm_campaign=Informz%20Mailing&_zs=BIgDR1&_zl=lS3w7)
 * **Geometric Casselman-Shalika in mixed characteristic**, *A. Iyengar, M. Lin, and K. Zou*
     * Submitted. [arXiv link](https://arxiv.org/abs/2408.07953)
