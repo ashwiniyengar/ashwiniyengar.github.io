@@ -2,7 +2,22 @@
 <a href="Kandel.xlsx">Download Excel Sheet</a>
 <br />
 <a href="https://github.com/ashwiniyengar/ashwiniyengar.github.io/releases/download/1/Kandel.zip">Download Zipped Audio Files</a>
-<br /><table border="1" class="dataframe table table-striped">
+<br /><style>
+    .audio-button {
+      font-size: 24px;
+      padding: 10px 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background: #333;
+      color: white;
+      margin: 5px;
+    }
+
+    .audio-button:hover {
+      background: #555;
+    }
+  </style><table border="1" class="dataframe table table-striped">
   <thead>
     <tr style="text-align: right;">
       <th>Index</th>
@@ -28,7 +43,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/NHAUNXBGEQPYI8I/M/b256-12080.mp4'>Audio</a></td>
       <td><a href='Audio Files/1. Dus freylache Russland.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/1. Dus freylache Russland.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/1. Dus freylache Russland.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>2</td>
@@ -40,7 +55,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/ONHV7QUHFTFQK8U/M/b256-fdff5.mp4'>Audio</a></td>
       <td><a href='Audio Files/2. Hopak.mp4'>Audio</a></td>
       <td>[New York]: Brunswick</td>
-      <td><audio controls src='Audio Files/2. Hopak.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/2. Hopak.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>3</td>
@@ -52,7 +67,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/QOJAJI5M4P5XC8G/M/b256-17436.mp4'>Audio</a></td>
       <td><a href='Audio Files/3. Dus zukele gelt.mp4'>Audio</a></td>
       <td>[New York]: Brunswick</td>
-      <td><audio controls src='Audio Files/3. Dus zukele gelt.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/3. Dus zukele gelt.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>4</td>
@@ -64,7 +79,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/YJJ2KULI3X7E78K/M/b256-4a661.mp4'>Audio</a></td>
       <td><a href='Audio Files/4. Sha! Der rebe tanzt.mp4'>Audio</a></td>
       <td>[New York]: Brunswick</td>
-      <td><audio controls src='Audio Files/4. Sha! Der rebe tanzt.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/4. Sha! Der rebe tanzt.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>5</td>
@@ -76,7 +91,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/7MZLAZO73AS5W8G/M/b256-14f21.mp4'>Audio</a></td>
       <td><a href='Audio Files/5. Russishe komarinska.mp4'>Audio</a></td>
       <td>[New York]: Brunswick</td>
-      <td><audio controls src='Audio Files/5. Russishe komarinska.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/5. Russishe komarinska.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>6</td>
@@ -88,7 +103,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/X2J7AITJCLUL786/M/b256-29d98.mp4'>Audio</a></td>
       <td><a href='Audio Files/6. Patch tanz.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/6. Patch tanz.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/6. Patch tanz.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>7</td>
@@ -100,7 +115,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/3IEFA4WRJR6DX8G/M/b256-27e15.mp4'>Audio</a></td>
       <td><a href='Audio Files/7. Sha!.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/7. Sha!.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/7. Sha!.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>8</td>
@@ -112,7 +127,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/2OU3RSHJFBP5P8E/M/b256-7ac7a.mp4'>Audio</a></td>
       <td><a href='Audio Files/8. Der Broiges tanz.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/8. Der Broiges tanz.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/8. Der Broiges tanz.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>9</td>
@@ -124,7 +139,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/LVFJVKEN5CND58R/M/b256-d0818.mp4'>Audio</a></td>
       <td><a href='Audio Files/9. A nacht in Gan Aden.mp4'>Audio</a></td>
       <td>[New York]: Brunswick</td>
-      <td><audio controls src='Audio Files/9. A nacht in Gan Aden.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/9. A nacht in Gan Aden.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>10</td>
@@ -136,7 +151,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/YCVM7NNOVZV3N9E/M/b256-fe9f6.mp4'>Audio</a></td>
       <td><a href='Audio Files/10. Bolter bulgar.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/10. Bolter bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/10. Bolter bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>11</td>
@@ -148,7 +163,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/HGPRRCCOTFECL8K/M/b256-c29d2.mp4'>Audio</a></td>
       <td><a href='Audio Files/11. Der erginegen fin tatta mama.mp4'>Audio</a></td>
       <td>[New York]: Brunswick</td>
-      <td><audio controls src='Audio Files/11. Der erginegen fin tatta mama.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/11. Der erginegen fin tatta mama.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>12</td>
@@ -160,7 +175,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/AAV2KSAS2N2UC8Q/M/b256-7cc23.mp4'>Audio</a></td>
       <td><a href='Audio Files/12. Mamaliga.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/12. Mamaliga.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/12. Mamaliga.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>13</td>
@@ -172,7 +187,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/NE4QG7QHMCQLU84/M/b256-2791d.mp4'>Audio</a></td>
       <td><a href='Audio Files/13. Flaskadriga.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/13. Flaskadriga.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/13. Flaskadriga.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>14</td>
@@ -184,7 +199,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/HFAJ2J7SXXRI78T/M/b256-4f4da.mp4'>Audio</a></td>
       <td><a href='Audio Files/14. Freylacher choosid.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/14. Freylacher choosid.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/14. Freylacher choosid.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>15</td>
@@ -196,7 +211,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/FE2LMYSLKY5Y384/M/b256-a021c.mp4'>Audio</a></td>
       <td><a href='Audio Files/15. Froeliche Rusiska.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/15. Froeliche Rusiska.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/15. Froeliche Rusiska.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>16</td>
@@ -208,7 +223,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/3PJTS6UDYHHKQ83/M/b256-aa80d.mp4'>Audio</a></td>
       <td><a href='Audio Files/16. Der gassen nigen.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/16. Der gassen nigen.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/16. Der gassen nigen.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>17</td>
@@ -220,7 +235,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/X7JZ72HNHU7ZQ8M/M/b256-50f0e.mp4'>Audio</a></td>
       <td><a href='Audio Files/17. Auf der Mohldivanka.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/17. Auf der Mohldivanka.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/17. Auf der Mohldivanka.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>18</td>
@@ -232,7 +247,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/WB5YLMG5P3FZR9D/M/b256-a082b.mp4'>Audio</a></td>
       <td><a href='Audio Files/18. A laibediga honga.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/18. A laibediga honga.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/18. A laibediga honga.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>19</td>
@@ -244,7 +259,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/5WUOFC5A3HSVY8Y/M/b256-b1192.mp4'>Audio</a></td>
       <td><a href='Audio Files/19. Die lustige chsideem.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/19. Die lustige chsideem.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/19. Die lustige chsideem.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>20</td>
@@ -256,7 +271,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/KWBHLMZKWPHCO8Z/M/b256-78848.mp4'>Audio</a></td>
       <td><a href='Audio Files/20. Bucharester bulgar.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/20. Bucharester bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/20. Bucharester bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>21</td>
@@ -268,7 +283,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/CMLYPYQYCNMZV8O/M/b256-1301b.mp4'>Audio</a></td>
       <td><a href='Audio Files/21. Die goldene chassina.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/21. Die goldene chassina.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/21. Die goldene chassina.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>22</td>
@@ -280,7 +295,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/IYY3J2JLB2UA78A/M/b256-c8090.mp4'>Audio</a></td>
       <td><a href='Audio Files/22. Yasser bulgar.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/22. Yasser bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/22. Yasser bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>23</td>
@@ -292,7 +307,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/DRHYBCQTUVXOK8H/M/b256-e6639.mp4'>Audio</a></td>
       <td><a href='Audio Files/23. Roumainische bulgar.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/23. Roumainische bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/23. Roumainische bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>24</td>
@@ -304,7 +319,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/FY3ZIR53JR64R8J/M/b256-fc3f7.mp4'>Audio</a></td>
       <td><a href='Audio Files/24. Der zeide mit die babba.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/24. Der zeide mit die babba.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/24. Der zeide mit die babba.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>25</td>
@@ -316,7 +331,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/CPWIIZYURKSQW8X/M/b256-8faaa.mp4'>Audio</a></td>
       <td><a href='Audio Files/25. Kiever bulgar.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/25. Kiever bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/25. Kiever bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>26</td>
@@ -328,7 +343,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/UHEKAWL7X2CHW9B/M/b256-f6c59.mp4'>Audio</a></td>
       <td><a href='Audio Files/26. Hopack.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/26. Hopack.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/26. Hopack.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>27</td>
@@ -340,7 +355,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/IGYE6F5O5DX5C8E/M/b256-08759.mp4'>Audio</a></td>
       <td><a href='Audio Files/27. Kolomeyka.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/27. Kolomeyka.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/27. Kolomeyka.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>28</td>
@@ -352,7 +367,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/XEASGHQETK6DC8U/M/b256-ad68e.mp4'>Audio</a></td>
       <td><a href='Audio Files/28. Pozsha.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/28. Pozsha.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/28. Pozsha.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>29</td>
@@ -364,7 +379,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/5766UOAKMR6E68U/M/b256-b3021.mp4'>Audio</a></td>
       <td><a href='Audio Files/29. Simchas toirah in der alter haim.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/29. Simchas toirah in der alter haim.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/29. Simchas toirah in der alter haim.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>30</td>
@@ -376,7 +391,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/XCNVQZHEQD44Q8H/M/b256-b464b.mp4'>Audio</a></td>
       <td><a href='Audio Files/30. דזשעקי, דזשעז אים אפ.mp4'>Audio</a></td>
       <td>Camden, New Jersey: Victor Talking Machine Co.</td>
-      <td><audio controls src='Audio Files/30. דזשעקי, דזשעז אים אפ.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/30. דזשעקי, דזשעז אים אפ.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>31</td>
@@ -388,7 +403,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/DMEJUWEZICT5B8N/M/b256-bf9d5.mp4'>Audio</a></td>
       <td><a href='Audio Files/31. A zoi feift min un a schwieger.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/31. A zoi feift min un a schwieger.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/31. A zoi feift min un a schwieger.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>32</td>
@@ -400,7 +415,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/OVXGDOR7EA7TN8U/M/b256-f8432.mp4'>Audio</a></td>
       <td><a href='Audio Files/32. A Yiddisha honga.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/32. A Yiddisha honga.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/32. A Yiddisha honga.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>33</td>
@@ -412,7 +427,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/LZB7RGXSS5EAD8C/M/b256-d00bf.mp4'>Audio</a></td>
       <td><a href='Audio Files/33. חתן כלה מזלטוב.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor Talking Machine Co.</td>
-      <td><audio controls src='Audio Files/33. חתן כלה מזלטוב.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/33. חתן כלה מזלטוב.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>34</td>
@@ -424,7 +439,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/SDRB7R66B5I729B/M/b256-e9b76.mp4'>Audio</a></td>
       <td><a href='Audio Files/34. Freylacher chosid.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/34. Freylacher chosid.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/34. Freylacher chosid.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>35</td>
@@ -436,7 +451,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/W4KYYYODMLTSH85/M/b256-ad2cc.mp4'>Audio</a></td>
       <td><a href='Audio Files/35. Oddessar bulgarish.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/35. Oddessar bulgarish.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/35. Oddessar bulgarish.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>36</td>
@@ -448,7 +463,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/GWFZSNIJBO3NU84/M/b256-ad665.mp4'>Audio</a></td>
       <td><a href='Audio Files/36. Die Turkishe chasene.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/36. Die Turkishe chasene.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/36. Die Turkishe chasene.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>37</td>
@@ -460,7 +475,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/4DJXAGUEF74CJ8S/M/b256-ae3a4.mp4'>Audio</a></td>
       <td><a href='Audio Files/37. Der muzinikel.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/37. Der muzinikel.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/37. Der muzinikel.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>38</td>
@@ -472,7 +487,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/XLMFZWNWQGQDK8Y/M/b256-7cff7.mp4'>Audio</a></td>
       <td><a href='Audio Files/38. Chevre, nit gezorgt.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/38. Chevre, nit gezorgt.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/38. Chevre, nit gezorgt.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>39</td>
@@ -484,7 +499,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/2BKKTZGQF6XJB8L/M/b256-3a309.mp4'>Audio</a></td>
       <td><a href='Audio Files/39. Der stiller bulgarish.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/39. Der stiller bulgarish.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/39. Der stiller bulgarish.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>40</td>
@@ -496,7 +511,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/TK2TNUVRINNN48J/M/b256-e1b69.mp4'>Audio</a></td>
       <td><a href='Audio Files/40. Dus geliebte Palestina.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/40. Dus geliebte Palestina.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/40. Dus geliebte Palestina.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>41</td>
@@ -508,7 +523,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/R6E7UJ3ZU2IYI8L/M/b256-b1fb6.mp4'>Audio</a></td>
       <td><a href='Audio Files/41. Lebedig und freylach.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/41. Lebedig und freylach.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/41. Lebedig und freylach.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>42</td>
@@ -520,7 +535,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/XQD35QLVZMTX78E/M/b256-48921.mp4'>Audio</a></td>
       <td><a href='Audio Files/42. Rusiche shaer-part 2.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/42. Rusiche shaer-part 2.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/42. Rusiche shaer-part 2.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>43</td>
@@ -532,7 +547,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/4N3QHUE5QU2P39E/M/b256-67c57.mp4'>Audio</a></td>
       <td><a href='Audio Files/43. Rusiche shaer-part 1.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/43. Rusiche shaer-part 1.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/43. Rusiche shaer-part 1.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>44</td>
@@ -544,7 +559,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/UXRT2QNMRLFVF8U/M/b256-7ea0b.mp4'>Audio</a></td>
       <td><a href='Audio Files/44. Dem trisker rebens nigen.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/44. Dem trisker rebens nigen.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/44. Dem trisker rebens nigen.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>45</td>
@@ -556,7 +571,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/G3OAC3IRLIZTI87/M/b256-def5a.mp4'>Audio</a></td>
       <td><a href='Audio Files/45. A freilachs von der chuppe.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/45. A freilachs von der chuppe.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/45. A freilachs von der chuppe.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>46</td>
@@ -568,7 +583,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/5PVIZKT7S2VDO8A/M/b256-39933.mp4'>Audio</a></td>
       <td><a href='Audio Files/46. Mazur weselny.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/46. Mazur weselny.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/46. Mazur weselny.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>47</td>
@@ -580,7 +595,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/KC4I7I5P7HDQ58Q/M/b256-ffa15.mp4'>Audio</a></td>
       <td><a href='Audio Files/47. Der Nicolaiver bulgar.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/47. Der Nicolaiver bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/47. Der Nicolaiver bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>48</td>
@@ -592,7 +607,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/AVPHCQGL4XKCU8G/M/b256-d2c27.mp4'>Audio</a></td>
       <td><a href='Audio Files/48. A abspiel far die machatonim.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/48. A abspiel far die machatonim.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/48. A abspiel far die machatonim.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>49</td>
@@ -604,7 +619,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/7LZTR4UNZFRKC8O/M/b256-70b84.mp4'>Audio</a></td>
       <td><a href='Audio Files/49. Die mamma is gegangen in mark arein.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/49. Die mamma is gegangen in mark arein.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/49. Die mamma is gegangen in mark arein.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>50</td>
@@ -616,7 +631,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/UH4G4SOBPNP2R8Q/M/b256-f1605.mp4'>Audio</a></td>
       <td><a href='Audio Files/50. Hora.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor Talking Machine Co.</td>
-      <td><audio controls src='Audio Files/50. Hora.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/50. Hora.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>51</td>
@@ -628,7 +643,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/SBSEB576WDCJ28Q/M/b256-2d33a.mp4'>Audio</a></td>
       <td><a href='Audio Files/51. נחת.mp4'>Audio</a></td>
       <td>Camden, New Jersey: Victor Talking Machine Co.</td>
-      <td><audio controls src='Audio Files/51. נחת.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/51. נחת.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>52</td>
@@ -640,7 +655,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/RFXF7SUDBCKZ48O/M/b256-09a12.mp4'>Audio</a></td>
       <td><a href='Audio Files/52. דער שכור׳ער מאלדאוואן.mp4'>Audio</a></td>
       <td>Camden, New Jersey: Victor Talking Machine Co.</td>
-      <td><audio controls src='Audio Files/52. דער שכור׳ער מאלדאוואן.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/52. דער שכור׳ער מאלדאוואן.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>53</td>
@@ -652,7 +667,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/LNJISHGXFE64A8V/M/b256-be65b.mp4'>Audio</a></td>
       <td><a href='Audio Files/53. Freyleche mechitonim.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/53. Freyleche mechitonim.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/53. Freyleche mechitonim.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>54</td>
@@ -664,7 +679,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/MEDLVCE5MTA4V8Z/M/b256-d8d83.mp4'>Audio</a></td>
       <td><a href='Audio Files/54. Russishe komarinska.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/54. Russishe komarinska.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/54. Russishe komarinska.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>55</td>
@@ -676,7 +691,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/7WMOPD4YL5OWY84/M/b256-8880d.mp4'>Audio</a></td>
       <td><a href='Audio Files/55. Es is schön lightig.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/55. Es is schön lightig.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/55. Es is schön lightig.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>56</td>
@@ -688,7 +703,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/OR27XGVL5S73P8N/M/b256-98f05.mp4'>Audio</a></td>
       <td><a href='Audio Files/56. Der zeide mit die babba.mp4'>Audio</a></td>
       <td>Nogent-sur-Seine, France: Gramophone Records</td>
-      <td><audio controls src='Audio Files/56. Der zeide mit die babba.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/56. Der zeide mit die babba.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>57</td>
@@ -700,7 +715,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/3F7EHRILP65VY8G/M/b256-004d1.mp4'>Audio</a></td>
       <td><a href='Audio Files/57. Die goldene chassina.mp4'>Audio</a></td>
       <td>Nogent-sur-Seine, France: Gramophone Records</td>
-      <td><audio controls src='Audio Files/57. Die goldene chassina.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/57. Die goldene chassina.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>58</td>
@@ -712,7 +727,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/EA6D5PDIKXBQA8Y/M/b256-e9b76.mp4'>Audio</a></td>
       <td><a href='Audio Files/58. דער פריילאכער חסיד.mp4'>Audio</a></td>
       <td>Camden, New Jersey: Victor Talking Machine Co.</td>
-      <td><audio controls src='Audio Files/58. דער פריילאכער חסיד.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/58. דער פריילאכער חסיד.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>59</td>
@@ -724,7 +739,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/PQV24VY5TMF2282/M/b256-149cf.mp4'>Audio</a></td>
       <td><a href='Audio Files/59. קאהען׳ס וויזיט צו דעם סעסקווי–סענטעניאל.mp4'>Audio</a></td>
       <td>Camden, New Jersey: Victor Talking Machine Co.</td>
-      <td><audio controls src='Audio Files/59. קאהען׳ס וויזיט צו דעם סעסקווי–סענטעניאל.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/59. קאהען׳ס וויזיט צו דעם סעסקווי–סענטעניאל.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>60</td>
@@ -736,7 +751,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/VXS5QW4YKVJGY85/M/b256-2b12a.mp4'>Audio</a></td>
       <td><a href='Audio Files/60. Machotonim a heim.mp4'>Audio</a></td>
       <td>[Chicago]: Brunswick-Balke-Collender Co.</td>
-      <td><audio controls src='Audio Files/60. Machotonim a heim.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/60. Machotonim a heim.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>61</td>
@@ -748,7 +763,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/3RZZ746PTDDEW8O/M/b256-a758e.mp4'>Audio</a></td>
       <td><a href='Audio Files/61. Far dem rebbins koovid.mp4'>Audio</a></td>
       <td>[Chicago]: Brunswick-Balke-Collender Co.</td>
-      <td><audio controls src='Audio Files/61. Far dem rebbins koovid.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/61. Far dem rebbins koovid.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>62</td>
@@ -760,7 +775,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/3II6HT4KTTJMF8X/M/b256-924b6.mp4'>Audio</a></td>
       <td><a href='Audio Files/62. Polka lubka.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/62. Polka lubka.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/62. Polka lubka.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>63</td>
@@ -772,7 +787,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/NJPK6SW6X65WS8U/M/b256-00c4e.mp4'>Audio</a></td>
       <td><a href='Audio Files/63. Dus zekele gelt.mp4'>Audio</a></td>
       <td>[London]: Decca Record Co.</td>
-      <td><audio controls src='Audio Files/63. Dus zekele gelt.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/63. Dus zekele gelt.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>64</td>
@@ -784,7 +799,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/7TMRNUT4IMETF8X/M/b256-72ef5.mp4'>Audio</a></td>
       <td><a href='Audio Files/64. Serba popilor.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/64. Serba popilor.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/64. Serba popilor.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>65</td>
@@ -796,7 +811,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/YJN62WOBVM25L83/M/b256-5cf78.mp4'>Audio</a></td>
       <td><a href='Audio Files/65. Doina.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/65. Doina.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/65. Doina.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>66</td>
@@ -808,7 +823,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/A5U5EMGKSUA7U9E/M/b256-9ca8f.mp4'>Audio</a></td>
       <td><a href='Audio Files/66. Kandel's bulgar.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/66. Kandel's bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/66. Kandel's bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>67</td>
@@ -820,7 +835,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/NJMYRHCYPURNW8R/M/b256-eb12c.mp4'>Audio</a></td>
       <td><a href='Audio Files/67. Yasser bulgar.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/67. Yasser bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/67. Yasser bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>68</td>
@@ -832,7 +847,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/TLPYNXTV7D32O8K/M/b256-15ef6.mp4'>Audio</a></td>
       <td><a href='Audio Files/68. Ma yofis.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/68. Ma yofis.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/68. Ma yofis.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>69</td>
@@ -844,7 +859,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/FUNYU7W3LZW4M9A/M/b256-32347.mp4'>Audio</a></td>
       <td><a href='Audio Files/69. Bukarester bulgar.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/69. Bukarester bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/69. Bukarester bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>70</td>
@@ -856,7 +871,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/7Q6JI2K2WSCNO9A/M/b256-35b10.mp4'>Audio</a></td>
       <td><a href='Audio Files/70. Mohlever bulgar.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/70. Mohlever bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/70. Mohlever bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>71</td>
@@ -868,7 +883,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/EOLEQOQANVW5K9D/M/b256-77598.mp4'>Audio</a></td>
       <td><a href='Audio Files/71. Yekaterinslaver bulgar.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/71. Yekaterinslaver bulgar.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/71. Yekaterinslaver bulgar.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>72</td>
@@ -880,7 +895,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/TIWMXBQMTZAAC8A/M/b256-37ae9.mp4'>Audio</a></td>
       <td><a href='Audio Files/72. Die goldene chasina.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/72. Die goldene chasina.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/72. Die goldene chasina.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>73</td>
@@ -892,7 +907,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/34HO5OSQTIO4A8P/M/b256-0237d.mp4'>Audio</a></td>
       <td><a href='Audio Files/73. Lebedig und freylach.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/73. Lebedig und freylach.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/73. Lebedig und freylach.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>74</td>
@@ -904,7 +919,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/O6FOPJJQTAIGY9D/M/b256-deb67.mp4'>Audio</a></td>
       <td><a href='Audio Files/74. Ba a glassella wein.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/74. Ba a glassella wein.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/74. Ba a glassella wein.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>75</td>
@@ -916,7 +931,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/VPXKTASDLM54Q8H/M/b256-45d66.mp4'>Audio</a></td>
       <td><a href='Audio Files/75. Purim by der seeda.mp4'>Audio</a></td>
       <td>New York: OKeh</td>
-      <td><audio controls src='Audio Files/75. Purim by der seeda.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/75. Purim by der seeda.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>76</td>
@@ -928,7 +943,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/7DKPA2SCDSVWC8G/M/b256-1ed59.mp4'>Audio</a></td>
       <td><a href='Audio Files/76. Lebedig, Chatskel.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/76. Lebedig, Chatskel.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/76. Lebedig, Chatskel.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>77</td>
@@ -940,7 +955,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/CY36IENXYSW2G83/M/b256-6f59a.mp4'>Audio</a></td>
       <td><a href='Audio Files/77. באפאליער פריילאכס.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor Talking Machine Co.</td>
-      <td><audio controls src='Audio Files/77. באפאליער פריילאכס.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/77. באפאליער פריילאכס.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>78</td>
@@ -952,7 +967,7 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/WYV2VGUHKBGCF8P/M/b256-1ed59.mp4'>Audio</a></td>
       <td><a href='Audio Files/78. לעבבדיג, חאצקעל.mp4'>Audio</a></td>
       <td>Camden, New Jersey: Victor Talking Machine Co.</td>
-      <td><audio controls src='Audio Files/78. לעבבדיג, חאצקעל.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/78. לעבבדיג, חאצקעל.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
     <tr>
       <td>79</td>
@@ -964,7 +979,16 @@
       <td><a href='https://asset.library.wisc.edu/1711.dl/52AI3F7RKGJLR8M/M/b256-1d785.mp4'>Audio</a></td>
       <td><a href='Audio Files/79. דוינא און האררא.mp4'>Audio</a></td>
       <td>Camden, N.J.: Victor</td>
-      <td><audio controls src='Audio Files/79. דוינא און האררא.mp4'></audio></td>
+      <td><button class='audio-button' data-audio='Audio Files/79. דוינא און האררא.mp4' aria-label='Play audio 1'>▶</button></td>
     </tr>
   </tbody>
-</table>
+</table><script>
+    document.querySelectorAll(".audio-button").forEach(button => {
+      button.addEventListener("click", () => {
+        const audio = document.createElement("audio");
+        audio.controls = true;
+        audio.src = button.dataset.audio;
+        button.replaceWith(audio);
+      });
+    });
+  </script>
