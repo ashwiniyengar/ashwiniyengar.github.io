@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! My name is Ashwin and I am a number theorist, working on the Langlands program. I am currently looking for tenure-track positions starting in Fall 2027.
+Hi! My name is Ashwin and I am a number theorist. My mathematical work primarily focuses on p-adic aspects of the Langlands program. I am currently on the academic job market. I also do consulting work for the [Initiative for Medicines, Access, and Knowledge](https://www.i-mak.org).
 
 From September 2024 to August 2025 I was the [American Mathematical Society Congressional Fellow](https://www.ams.org/government/government/ams-congressional-fellowship), working for the [U.S. Senate Health, Education, Labor and Pensions Committee](https://www.help.senate.gov/ranking/about) on health care policy for Senator Bernie Sanders. I worked on a broad range of issues across the committee, but primarily focus on prescription drug pricing and regulation.
 
